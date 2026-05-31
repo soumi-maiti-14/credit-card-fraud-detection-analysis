@@ -1,0 +1,7 @@
+pandas
+Numpy
+matplotlib
+seaborn
+scikit-learn
+XGBoost
+Jupiter
